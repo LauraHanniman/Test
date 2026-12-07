@@ -9,4 +9,4 @@ Points
 2. two 
 3. one
 
-see [findings.md](Findings)
+see [Findings)](https://github.com/LauraHanniman/Test/blob/main/Findings.md)
